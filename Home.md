@@ -1,0 +1,1 @@
+- Weekly meetings on Thursdays between 17:30 and 18:30.
